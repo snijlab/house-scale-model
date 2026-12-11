@@ -1,0 +1,97 @@
+{
+ "_about": "Synthetic test data for photo_fit.py: the example house (examples/build_model_example.py) seen from the south-west. Real mm, origin at the inner south-west corner; the south facade's outer face is y = -225, the west facade's x = -225. points: [X, Y, image column of a vertical edge]. Expected result: camera near (-6000, -9000), hfov about 63 deg, camera height 1600 mm, the asked heights 2300 (living-room window head), 2600 (ground-floor wall top) and 900 (study window sill).",
+ "image_width": 1600,
+ "points": [
+  [
+   -225,
+   -225,
+   766.5
+  ],
+  [
+   600,
+   -225,
+   848.2
+  ],
+  [
+   2200,
+   -225,
+   988.2
+  ],
+  [
+   3000,
+   -225,
+   1050.4
+  ],
+  [
+   3900,
+   -225,
+   1115.1
+  ],
+  [
+   5000,
+   -225,
+   1187.4
+  ],
+  [
+   6600,
+   -225,
+   1281.4
+  ],
+  [
+   7425,
+   -225,
+   1325.4
+  ],
+  [
+   -225,
+   1200,
+   679.2
+  ],
+  [
+   -225,
+   2800,
+   600.0
+  ],
+  [
+   -225,
+   6000,
+   481.5
+  ],
+  [
+   -225,
+   7600,
+   436.0
+  ],
+  [
+   -225,
+   9825,
+   383.4
+  ]
+ ],
+ "heights": {
+  "horizon_v": 520,
+  "ref": [
+   3450,
+   -225,
+   0,
+   685.1
+  ],
+  "ask": [
+   [
+    600,
+    -225,
+    437.1
+   ],
+   [
+    7425,
+    -225,
+    432.6
+   ],
+   [
+    5000,
+    -225,
+    587.5
+   ]
+  ]
+ }
+}
